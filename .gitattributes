@@ -1,0 +1,9 @@
+# Normalise line endings in the repository so Windows checkouts do not
+# produce whole-file diffs. Working-tree line endings stay native.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.pdf binary
+*.db binary
